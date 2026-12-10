@@ -24,37 +24,6 @@ st.set_page_config(
 )
 
 
-# Dashboard access control
-import hmac
-
-dashboard_password = os.getenv("HW3_DASHBOARD_PASSWORD")
-
-if dashboard_password:
-
-    if not st.session_state.get("authenticated", False):
-
-        st.title("AutoVoice AI")
-        st.caption("AI-Native Systems Design - HW3")
-
-        with st.form("login_form"):
-            password = st.text_input(
-                "Access password",
-                type="password"
-            )
-            submitted = st.form_submit_button("Login")
-
-        if submitted:
-            if hmac.compare_digest(
-                password.encode("utf-8"),
-                dashboard_password.encode("utf-8")
-            ):
-                st.session_state.authenticated = True
-                st.rerun()
-            else:
-                st.error("Incorrect password")
-
-        st.stop()
-
 
 init_db()
 

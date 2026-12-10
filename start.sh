@@ -3,7 +3,6 @@
 set -e
 
 : "${GAPGPT_API_KEY:?Missing API key}"
-: "${HW3_DASHBOARD_PASSWORD:?Missing dashboard password}"
 
 mkdir -p /data/audio /data/traces
 
