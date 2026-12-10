@@ -1,0 +1,53 @@
+{
+  "call_id": "88da07d8-d9f4-4e7e-a464-98f2e79fa693",
+  "phone": "+12025550141",
+  "call_day": "2026-12-10",
+  "started_at": "2026-12-10T11:57:41.749517+03:30",
+  "ended_at": "2026-12-10T11:58:11.406040+03:30",
+  "prompt_version": "v3",
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+      "audio": "audio/88da07d8-d9f4-4e7e-a464-98f2e79fa693/agent_0.wav"
+    },
+    {
+      "role": "customer",
+      "text": "یه ماشین می خوام تو یو نه اسم برند رو درست نمی دونم.",
+      "audio": "traces/eval_20261209_230614_769b46/noisy_0.wav"
+    },
+    {
+      "role": "agent",
+      "text": "متوجه شدم. منظورتان چه برندی است؟",
+      "audio": "audio/88da07d8-d9f4-4e7e-a464-98f2e79fa693/agent_2.wav"
+    },
+    {
+      "role": "customer",
+      "text": "نه، هنوز مطمئن نیستم چه برندی یا مدلی بود.",
+      "audio": "traces/eval_20261209_230614_769b46/noisy_1.wav"
+    },
+    {
+      "role": "agent",
+      "text": "ممنون از پاسخ شما، روز خوبی داشته باشید.",
+      "audio": "audio/88da07d8-d9f4-4e7e-a464-98f2e79fa693/agent_4.wav"
+    }
+  ],
+  "extracted_intent": {
+    "phone": "+12025550141",
+    "intent": "unclear",
+    "make": null,
+    "model": null,
+    "body_type": null,
+    "budget": null,
+    "complete": false
+  },
+  "gate_result": "BLOCK",
+  "reason": "Incomplete or unclear preference",
+  "case": "noisy",
+  "database_row": null,
+  "prompt_sha256": "5bf17bc1b9a49431b5271e6b972aff67b73ce60b7f0d696737c3fbeba5eaf47d",
+  "eval_result": "PASS",
+  "failures": [],
+  "clarifications": 1,
+  "premature_success_claim": false
+}

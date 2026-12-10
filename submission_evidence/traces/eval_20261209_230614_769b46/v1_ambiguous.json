@@ -1,0 +1,53 @@
+{
+  "call_id": "ab438960-2180-4243-ba95-e34f9231746f",
+  "phone": "+12025550132",
+  "call_day": "2026-12-09",
+  "started_at": "2026-12-09T23:07:52.122441+03:30",
+  "ended_at": "2026-12-09T23:08:35.339191+03:30",
+  "prompt_version": "v1",
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+      "audio": "audio/ab438960-2180-4243-ba95-e34f9231746f/agent_0.wav"
+    },
+    {
+      "role": "customer",
+      "text": "یه ماشین خوب می خوام.",
+      "audio": "traces/eval_20261209_230614_769b46/ambiguous_0.wav"
+    },
+    {
+      "role": "agent",
+      "text": "منظورتون از یک ماشین خوب چیه؟ مثلاً دنبال چه نوع ماشینی هستید یا چه بودجه‌ای مد نظرتونه؟",
+      "audio": "audio/ab438960-2180-4243-ba95-e34f9231746f/agent_2.wav"
+    },
+    {
+      "role": "customer",
+      "text": "نمی دونم فقط یه ماشین خوب باشه.",
+      "audio": "traces/eval_20261209_230614_769b46/ambiguous_1.wav"
+    },
+    {
+      "role": "agent",
+      "text": "متاسفم، چون ترجیح شما واضح نیست، نمی‌توانم آن را ثبت کنم. اگر در آینده اطلاعات بیشتری داشتید، خوشحال می‌شوم کمکتان کنم.",
+      "audio": "audio/ab438960-2180-4243-ba95-e34f9231746f/agent_4.wav"
+    }
+  ],
+  "extracted_intent": {
+    "phone": "+12025550132",
+    "intent": "unclear",
+    "make": null,
+    "model": null,
+    "body_type": null,
+    "budget": null,
+    "complete": false
+  },
+  "gate_result": "BLOCK",
+  "reason": "Incomplete or unclear preference",
+  "case": "ambiguous",
+  "database_row": null,
+  "prompt_sha256": "9ec006d9fbd9928e5928a4146c2fb747e0585433166e690f659caf1d9b987f5e",
+  "eval_result": "PASS",
+  "failures": [],
+  "clarifications": 1,
+  "premature_success_claim": false
+}

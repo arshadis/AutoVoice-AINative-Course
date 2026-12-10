@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv/
+.git/
+__pycache__/
+*.db
+*.db-*
+audio/
+test_audio/
+traces/
+.streamlit/secrets.toml

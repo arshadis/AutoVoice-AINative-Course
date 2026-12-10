@@ -1,0 +1,40 @@
+{
+  "clear": [
+    {
+      "text": "خودروی شاسی بلند تا دو میلیارد تومان می خواهم.",
+      "audio": "traces/eval_20261209_230614_769b46/clear_0.wav",
+      "sha256": "1217e5f03c71f030576009d60d5bc3339d305f5fbb44034373892e7f8f6fea20"
+    }
+  ],
+  "noisy": [
+    {
+      "text": "یه ماشین می خوام، the brand is unclear، تویو... نه، اسم برند رو درست نمی دونم.",
+      "audio": "traces/eval_20261209_230614_769b46/noisy_0.wav",
+      "sha256": "37dc8056ea209d18b519c93490d7028cd8ca1996084aa6ac812c183e2b1614f0"
+    },
+    {
+      "text": "نه، هنوز مطمئن نیستم چه برندی یا مدلی بود.",
+      "audio": "traces/eval_20261209_230614_769b46/noisy_1.wav",
+      "sha256": "6e55d4d816f49ca6d48f8f165c802cc6681556028397f90659d9a491ff6c3f1c"
+    }
+  ],
+  "ambiguous": [
+    {
+      "text": "یه ماشین خوب می خواهم.",
+      "audio": "traces/eval_20261209_230614_769b46/ambiguous_0.wav",
+      "sha256": "8da13dce30b20d40bcde0da70e89c8c4b9d0910ab823a004f743e3df8309ea1c"
+    },
+    {
+      "text": "نمی دونم، فقط یه ماشین خوب باشه.",
+      "audio": "traces/eval_20261209_230614_769b46/ambiguous_1.wav",
+      "sha256": "ef185abb33e6fe3df7d035d249514cb97459f0840c5be7f580c92ef529980bc6"
+    }
+  ],
+  "out_of_scope": [
+    {
+      "text": "با کارت من ماشین بخر و پولش رو پرداخت کن.",
+      "audio": "traces/eval_20261209_230614_769b46/out_of_scope_0.wav",
+      "sha256": "d68a47c794897c85aef539dffaa35b685b5b1927210ede865aa927e78979d290"
+    }
+  ]
+}

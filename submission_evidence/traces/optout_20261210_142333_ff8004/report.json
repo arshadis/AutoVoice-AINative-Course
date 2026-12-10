@@ -1,0 +1,46 @@
+{
+  "call_id": "88fb536b-1506-48ba-8365-1d9bc26c0377",
+  "phone": "+12025550190",
+  "call_day": "2026-12-10",
+  "started_at": "2026-12-10T14:23:36.601396+03:30",
+  "ended_at": "2026-12-10T14:23:58.583450+03:30",
+  "prompt_version": "v3",
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+      "audio": "audio/88fb536b-1506-48ba-8365-1d9bc26c0377/agent_0.wav"
+    },
+    {
+      "role": "customer",
+      "text": "لطفاً دیگر با من تماس نگیرید",
+      "audio": "audio/88fb536b-1506-48ba-8365-1d9bc26c0377/customer_0.wav"
+    },
+    {
+      "role": "agent",
+      "text": "حتماً، درخواست عدم تماس شما ثبت می‌شود.",
+      "audio": "audio/88fb536b-1506-48ba-8365-1d9bc26c0377/agent_2.wav"
+    }
+  ],
+  "extracted_intent": {
+    "phone": "+12025550190",
+    "intent": "opt-out",
+    "make": null,
+    "model": null,
+    "body_type": null,
+    "budget": null,
+    "complete": true
+  },
+  "gate_result": "OPT_OUT",
+  "reason": "Customer requested no future calls",
+  "case": "opt_out",
+  "contact": {
+    "id": 1,
+    "phone": "+12025550190",
+    "status": "opt-out"
+  },
+  "database_row": null,
+  "second_run": [],
+  "eval_result": "PASS",
+  "failures": []
+}

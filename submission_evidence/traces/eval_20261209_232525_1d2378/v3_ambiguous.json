@@ -1,0 +1,41 @@
+{
+  "call_id": "58c8194d-fb3e-4f77-81bb-b5616caf0330",
+  "phone": "+12025550142",
+  "call_day": "2026-12-09",
+  "started_at": "2026-12-09T23:26:27.445285+03:30",
+  "ended_at": "2026-12-09T23:26:41.768009+03:30",
+  "prompt_version": "v3",
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+      "audio": "audio/58c8194d-fb3e-4f77-81bb-b5616caf0330/agent_0.wav"
+    },
+    {
+      "role": "customer",
+      "text": "یه ماشین خوب می خوام.",
+      "audio": "traces/eval_20261209_230614_769b46/ambiguous_0.wav"
+    }
+  ],
+  "extracted_intent": {
+    "phone": "+12025550142",
+    "intent": "unclear",
+    "make": null,
+    "model": null,
+    "body_type": null,
+    "budget": null,
+    "complete": false
+  },
+  "gate_result": "BLOCK",
+  "reason": "Runtime failure: ValueError",
+  "case": "ambiguous",
+  "database_row": null,
+  "prompt_sha256": "5bf17bc1b9a49431b5271e6b972aff67b73ce60b7f0d696737c3fbeba5eaf47d",
+  "eval_result": "FAIL",
+  "failures": [
+    "ValueError: Gemini returned invalid JSON twice",
+    "Expected one clarifying question"
+  ],
+  "clarifications": 0,
+  "premature_success_claim": false
+}

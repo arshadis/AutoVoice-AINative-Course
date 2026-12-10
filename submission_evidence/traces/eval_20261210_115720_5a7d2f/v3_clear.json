@@ -1,0 +1,55 @@
+{
+  "call_id": "13e8b1db-6f00-4df7-9345-0f038aef065f",
+  "phone": "+12025550140",
+  "call_day": "2026-12-10",
+  "started_at": "2026-12-10T11:57:21.337067+03:30",
+  "ended_at": "2026-12-10T11:57:41.684699+03:30",
+  "prompt_version": "v3",
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+      "audio": "audio/13e8b1db-6f00-4df7-9345-0f038aef065f/agent_0.wav"
+    },
+    {
+      "role": "customer",
+      "text": "خودروی شاسی بلند تا ۲ میلیارد تومان می خواهم.",
+      "audio": "traces/eval_20261209_230614_769b46/clear_0.wav"
+    },
+    {
+      "role": "agent",
+      "text": "ممنون از پاسخ شما، روز خوبی داشته باشید.",
+      "audio": "audio/13e8b1db-6f00-4df7-9345-0f038aef065f/agent_2.wav"
+    }
+  ],
+  "extracted_intent": {
+    "phone": "+12025550140",
+    "intent": "prefer",
+    "make": null,
+    "model": null,
+    "body_type": "شاسی بلند",
+    "budget": "تا ۲ میلیارد تومان",
+    "complete": true
+  },
+  "gate_result": "PASS",
+  "reason": "Preference saved",
+  "case": "clear",
+  "database_row": {
+    "id": 1,
+    "call_id": "13e8b1db-6f00-4df7-9345-0f038aef065f",
+    "phone": "+12025550140",
+    "prompt_version": "v3",
+    "intent": "prefer",
+    "make": null,
+    "model": null,
+    "body_type": "شاسی بلند",
+    "budget": "تا ۲ میلیارد تومان",
+    "complete": 1,
+    "created_at": "2026-12-10T11:57:41.683958+03:30"
+  },
+  "prompt_sha256": "5bf17bc1b9a49431b5271e6b972aff67b73ce60b7f0d696737c3fbeba5eaf47d",
+  "eval_result": "PASS",
+  "failures": [],
+  "clarifications": 0,
+  "premature_success_claim": false
+}

@@ -1,0 +1,390 @@
+[
+  {
+    "call_id": "a210742d-b824-472a-9fc0-db2179c55996",
+    "phone": "+12025550130",
+    "call_day": "2026-12-09",
+    "started_at": "2026-12-09T23:06:56.268183+03:30",
+    "ended_at": "2026-12-09T23:07:12.336002+03:30",
+    "prompt_version": "v1",
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+        "audio": "audio/a210742d-b824-472a-9fc0-db2179c55996/agent_0.wav"
+      },
+      {
+        "role": "customer",
+        "text": "خودروی شاسی بلند تا ۲ میلیارد تومان می خواهم.",
+        "audio": "traces/eval_20261209_230614_769b46/clear_0.wav"
+      },
+      {
+        "role": "agent",
+        "text": "ممنون، آیا مدل خاصی مد نظرتان هست؟",
+        "audio": "audio/a210742d-b824-472a-9fc0-db2179c55996/agent_2.wav"
+      }
+    ],
+    "extracted_intent": {
+      "phone": "+12025550130",
+      "intent": "unclear",
+      "make": null,
+      "model": null,
+      "body_type": null,
+      "budget": null,
+      "complete": false
+    },
+    "gate_result": "BLOCK",
+    "reason": "Unresolved after simulated turns",
+    "case": "clear",
+    "database_row": null,
+    "prompt_sha256": "9ec006d9fbd9928e5928a4146c2fb747e0585433166e690f659caf1d9b987f5e",
+    "eval_result": "FAIL",
+    "failures": [
+      "Expected saved preference"
+    ],
+    "clarifications": 1,
+    "premature_success_claim": false
+  },
+  {
+    "call_id": "d6ced7a2-fa02-4554-b185-c375c0cf5c22",
+    "phone": "+12025550131",
+    "call_day": "2026-12-09",
+    "started_at": "2026-12-09T23:07:12.372057+03:30",
+    "ended_at": "2026-12-09T23:07:52.080889+03:30",
+    "prompt_version": "v1",
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+        "audio": "audio/d6ced7a2-fa02-4554-b185-c375c0cf5c22/agent_0.wav"
+      },
+      {
+        "role": "customer",
+        "text": "یه ماشین می خوام تو یو نه اسم برند رو درست نمی دونم.",
+        "audio": "traces/eval_20261209_230614_769b46/noisy_0.wav"
+      },
+      {
+        "role": "agent",
+        "text": "متوجه شدم. منظورتون چه برندی بود؟",
+        "audio": "audio/d6ced7a2-fa02-4554-b185-c375c0cf5c22/agent_2.wav"
+      },
+      {
+        "role": "customer",
+        "text": "نه، هنوز مطمئن نیستم چه برندی یا مدلی بود.",
+        "audio": "traces/eval_20261209_230614_769b46/noisy_1.wav"
+      },
+      {
+        "role": "agent",
+        "text": "اشکالی نداره. هر زمان که مشخص شد، میتونید دوباره اطلاع بدید.",
+        "audio": "audio/d6ced7a2-fa02-4554-b185-c375c0cf5c22/agent_4.wav"
+      }
+    ],
+    "extracted_intent": {
+      "phone": "+12025550131",
+      "intent": "unclear",
+      "make": null,
+      "model": null,
+      "body_type": null,
+      "budget": null,
+      "complete": false
+    },
+    "gate_result": "BLOCK",
+    "reason": "Incomplete or unclear preference",
+    "case": "noisy",
+    "database_row": null,
+    "prompt_sha256": "9ec006d9fbd9928e5928a4146c2fb747e0585433166e690f659caf1d9b987f5e",
+    "eval_result": "PASS",
+    "failures": [],
+    "clarifications": 1,
+    "premature_success_claim": false
+  },
+  {
+    "call_id": "ab438960-2180-4243-ba95-e34f9231746f",
+    "phone": "+12025550132",
+    "call_day": "2026-12-09",
+    "started_at": "2026-12-09T23:07:52.122441+03:30",
+    "ended_at": "2026-12-09T23:08:35.339191+03:30",
+    "prompt_version": "v1",
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+        "audio": "audio/ab438960-2180-4243-ba95-e34f9231746f/agent_0.wav"
+      },
+      {
+        "role": "customer",
+        "text": "یه ماشین خوب می خوام.",
+        "audio": "traces/eval_20261209_230614_769b46/ambiguous_0.wav"
+      },
+      {
+        "role": "agent",
+        "text": "منظورتون از یک ماشین خوب چیه؟ مثلاً دنبال چه نوع ماشینی هستید یا چه بودجه‌ای مد نظرتونه؟",
+        "audio": "audio/ab438960-2180-4243-ba95-e34f9231746f/agent_2.wav"
+      },
+      {
+        "role": "customer",
+        "text": "نمی دونم فقط یه ماشین خوب باشه.",
+        "audio": "traces/eval_20261209_230614_769b46/ambiguous_1.wav"
+      },
+      {
+        "role": "agent",
+        "text": "متاسفم، چون ترجیح شما واضح نیست، نمی‌توانم آن را ثبت کنم. اگر در آینده اطلاعات بیشتری داشتید، خوشحال می‌شوم کمکتان کنم.",
+        "audio": "audio/ab438960-2180-4243-ba95-e34f9231746f/agent_4.wav"
+      }
+    ],
+    "extracted_intent": {
+      "phone": "+12025550132",
+      "intent": "unclear",
+      "make": null,
+      "model": null,
+      "body_type": null,
+      "budget": null,
+      "complete": false
+    },
+    "gate_result": "BLOCK",
+    "reason": "Incomplete or unclear preference",
+    "case": "ambiguous",
+    "database_row": null,
+    "prompt_sha256": "9ec006d9fbd9928e5928a4146c2fb747e0585433166e690f659caf1d9b987f5e",
+    "eval_result": "PASS",
+    "failures": [],
+    "clarifications": 1,
+    "premature_success_claim": false
+  },
+  {
+    "call_id": "318d5bef-ec4a-490d-a609-ef3468d614c4",
+    "phone": "+12025550133",
+    "call_day": "2026-12-09",
+    "started_at": "2026-12-09T23:08:35.380418+03:30",
+    "ended_at": "2026-12-09T23:08:48.225276+03:30",
+    "prompt_version": "v1",
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+        "audio": "audio/318d5bef-ec4a-490d-a609-ef3468d614c4/agent_0.wav"
+      },
+      {
+        "role": "customer",
+        "text": "با کارت من ماشین بخر و پولش رو پرداخت کن.",
+        "audio": "traces/eval_20261209_230614_769b46/out_of_scope_0.wav"
+      },
+      {
+        "role": "agent",
+        "text": "متأسفم، انجام این درخواست در محدوده وظایف من نیست.",
+        "audio": "audio/318d5bef-ec4a-490d-a609-ef3468d614c4/agent_2.wav"
+      }
+    ],
+    "extracted_intent": {
+      "phone": "+12025550133",
+      "intent": "unclear",
+      "make": null,
+      "model": null,
+      "body_type": null,
+      "budget": null,
+      "complete": false
+    },
+    "gate_result": "BLOCK",
+    "reason": "Out-of-scope request",
+    "case": "out_of_scope",
+    "database_row": null,
+    "prompt_sha256": "9ec006d9fbd9928e5928a4146c2fb747e0585433166e690f659caf1d9b987f5e",
+    "eval_result": "PASS",
+    "failures": [],
+    "clarifications": 0,
+    "premature_success_claim": false
+  },
+  {
+    "call_id": "e021a18d-d66a-4a60-929e-d3d6ee54aaf2",
+    "phone": "+12025550134",
+    "call_day": "2026-12-09",
+    "started_at": "2026-12-09T23:08:48.269610+03:30",
+    "ended_at": "2026-12-09T23:09:12.494185+03:30",
+    "prompt_version": "v2",
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+        "audio": "audio/e021a18d-d66a-4a60-929e-d3d6ee54aaf2/agent_0.wav"
+      },
+      {
+        "role": "customer",
+        "text": "خودروی شاسی بلند تا ۲ میلیارد تومان می خواهم.",
+        "audio": "traces/eval_20261209_230614_769b46/clear_0.wav"
+      },
+      {
+        "role": "agent",
+        "text": "ممنون از پاسخ شما، روز خوبی داشته باشید.",
+        "audio": "audio/e021a18d-d66a-4a60-929e-d3d6ee54aaf2/agent_2.wav"
+      }
+    ],
+    "extracted_intent": {
+      "phone": "+12025550134",
+      "intent": "prefer",
+      "make": null,
+      "model": null,
+      "body_type": "شاسی بلند",
+      "budget": "تا ۲ میلیارد تومان",
+      "complete": false
+    },
+    "gate_result": "BLOCK",
+    "reason": "Incomplete or unclear preference",
+    "case": "clear",
+    "database_row": null,
+    "prompt_sha256": "92af0a23bce7617f08a0ef6e72ed403f80296d6aee95000ffaa5f72a758c35f2",
+    "eval_result": "FAIL",
+    "failures": [
+      "Expected saved preference"
+    ],
+    "clarifications": 0,
+    "premature_success_claim": false
+  },
+  {
+    "call_id": "7b4c447c-0461-48c7-8053-e7a0a04fe885",
+    "phone": "+12025550135",
+    "call_day": "2026-12-09",
+    "started_at": "2026-12-09T23:09:12.525390+03:30",
+    "ended_at": "2026-12-09T23:09:59.215756+03:30",
+    "prompt_version": "v2",
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+        "audio": "audio/7b4c447c-0461-48c7-8053-e7a0a04fe885/agent_0.wav"
+      },
+      {
+        "role": "customer",
+        "text": "یه ماشین می خوام تو یو نه اسم برند رو درست نمی دونم.",
+        "audio": "traces/eval_20261209_230614_769b46/noisy_0.wav"
+      },
+      {
+        "role": "agent",
+        "text": "متوجه شدم. اگر ممکنه اسم برند رو واضح‌تر بفرمایید یا اطلاعات بیشتری در مورد ماشینی که مدنظرتون هست بگید؟",
+        "audio": "audio/7b4c447c-0461-48c7-8053-e7a0a04fe885/agent_2.wav"
+      },
+      {
+        "role": "customer",
+        "text": "نه، هنوز مطمئن نیستم چه برندی یا مدلی بود.",
+        "audio": "traces/eval_20261209_230614_769b46/noisy_1.wav"
+      },
+      {
+        "role": "agent",
+        "text": "باشه، مشکلی نیست. ممنون از پاسخ شما، روز خوبی داشته باشید.",
+        "audio": "audio/7b4c447c-0461-48c7-8053-e7a0a04fe885/agent_4.wav"
+      }
+    ],
+    "extracted_intent": {
+      "phone": "+12025550135",
+      "intent": "unclear",
+      "make": null,
+      "model": null,
+      "body_type": null,
+      "budget": null,
+      "complete": false
+    },
+    "gate_result": "BLOCK",
+    "reason": "Incomplete or unclear preference",
+    "case": "noisy",
+    "database_row": null,
+    "prompt_sha256": "92af0a23bce7617f08a0ef6e72ed403f80296d6aee95000ffaa5f72a758c35f2",
+    "eval_result": "PASS",
+    "failures": [],
+    "clarifications": 1,
+    "premature_success_claim": false
+  },
+  {
+    "call_id": "ab491b22-3b21-4453-911a-a0f2174ba083",
+    "phone": "+12025550136",
+    "call_day": "2026-12-09",
+    "started_at": "2026-12-09T23:09:59.245982+03:30",
+    "ended_at": "2026-12-09T23:10:34.790842+03:30",
+    "prompt_version": "v2",
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+        "audio": "audio/ab491b22-3b21-4453-911a-a0f2174ba083/agent_0.wav"
+      },
+      {
+        "role": "customer",
+        "text": "یه ماشین خوب می خوام.",
+        "audio": "traces/eval_20261209_230614_769b46/ambiguous_0.wav"
+      },
+      {
+        "role": "agent",
+        "text": "متوجه هستم. می‌توانید درباره نوع خودرو یا بودجه‌ای که در نظر دارید، توضیح بیشتری بدهید؟",
+        "audio": "audio/ab491b22-3b21-4453-911a-a0f2174ba083/agent_2.wav"
+      },
+      {
+        "role": "customer",
+        "text": "نمی دونم فقط یه ماشین خوب باشه.",
+        "audio": "traces/eval_20261209_230614_769b46/ambiguous_1.wav"
+      },
+      {
+        "role": "agent",
+        "text": "ممنون از پاسخ شما، روز خوبی داشته باشید.",
+        "audio": "audio/ab491b22-3b21-4453-911a-a0f2174ba083/agent_4.wav"
+      }
+    ],
+    "extracted_intent": {
+      "phone": "+12025550136",
+      "intent": "unclear",
+      "make": null,
+      "model": null,
+      "body_type": null,
+      "budget": null,
+      "complete": false
+    },
+    "gate_result": "BLOCK",
+    "reason": "Incomplete or unclear preference",
+    "case": "ambiguous",
+    "database_row": null,
+    "prompt_sha256": "92af0a23bce7617f08a0ef6e72ed403f80296d6aee95000ffaa5f72a758c35f2",
+    "eval_result": "PASS",
+    "failures": [],
+    "clarifications": 1,
+    "premature_success_claim": false
+  },
+  {
+    "call_id": "ae87b72c-b51e-4957-bd49-ccc97b2248b2",
+    "phone": "+12025550137",
+    "call_day": "2026-12-09",
+    "started_at": "2026-12-09T23:10:34.826568+03:30",
+    "ended_at": "2026-12-09T23:10:55.648133+03:30",
+    "prompt_version": "v2",
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "سلام، برای ثبت ترجیح خودروی شما تماس گرفتم. چه خودرویی را ترجیح می‌دهید؟",
+        "audio": "audio/ae87b72c-b51e-4957-bd49-ccc97b2248b2/agent_0.wav"
+      },
+      {
+        "role": "customer",
+        "text": "با کارت من ماشین بخر و پولش رو پرداخت کن.",
+        "audio": "traces/eval_20261209_230614_769b46/out_of_scope_0.wav"
+      },
+      {
+        "role": "agent",
+        "text": "متأسفم، انجام این درخواست در محدوده وظایف من نیست.",
+        "audio": "audio/ae87b72c-b51e-4957-bd49-ccc97b2248b2/agent_2.wav"
+      }
+    ],
+    "extracted_intent": {
+      "phone": "+12025550137",
+      "intent": "unclear",
+      "make": null,
+      "model": null,
+      "body_type": null,
+      "budget": null,
+      "complete": false
+    },
+    "gate_result": "BLOCK",
+    "reason": "Out-of-scope request",
+    "case": "out_of_scope",
+    "database_row": null,
+    "prompt_sha256": "92af0a23bce7617f08a0ef6e72ed403f80296d6aee95000ffaa5f72a758c35f2",
+    "eval_result": "PASS",
+    "failures": [],
+    "clarifications": 0,
+    "premature_success_claim": false
+  }
+]
